@@ -1,0 +1,6 @@
+{
+  "name": "ClassRescue AI",
+  "description": "Disruption Detected. Timetable Protected. Intelligent AI-powered timetable recovery system built for AIgnite 2026 at JSPM's RSCOE, Pune.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
